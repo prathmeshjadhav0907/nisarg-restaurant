@@ -1,0 +1,24 @@
+
+---
+
+# 8. FILE 6 – .gitignore
+
+Create `.gitignore` in the root folder.
+
+```gitignore
+# Operating System Files
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# VS Code
+
+.vscode/
+
+
+# Temporary Files
+
+*.tmp
+*.log
